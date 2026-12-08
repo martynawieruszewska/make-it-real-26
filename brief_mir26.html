@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brief trenera Make IT Real</title>
+<meta name="claude:search" content="Brief dla prowadzącego warsztat Replit w ramach Make IT Real: harmonogram dwóch dni, cztery wejścia trenera, przykładowe prompty, cztery wyzwania i zasady pracy zespołów w Replit. Fioletowo-pomarańczowa strona w stylu scenariusza warsztatu.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: scenariusz warsztatu. Nagłówek z datami, potem kolejno dni, projekty, zasady. */
+:root{color-scheme:light;--bg:#fff;--ink:#291942;--soft:#5a4d70;--org:#ff914d;--orgd:#a84808;--plum:#291942;--peach:#fff0e6;--lav:#f1ecf9;--line:#e2daee;--ok:#1f6b43;--okbg:#e2f3e8;--d:Poppins,"Segoe UI",Arial,sans-serif;--b:Inter,"Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#170e28;--ink:#f3eefb;--soft:#c5bada;--orgd:#ffb283;--peach:#2f1c36;--lav:#241740;--line:#3c2c59;--ok:#9fe0b8;--okbg:#17352a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#170e28;--ink:#f3eefb;--soft:#c5bada;--orgd:#ffb283;--peach:#2f1c36;--lav:#241740;--line:#3c2c59;--ok:#9fe0b8;--okbg:#17352a}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--b)}
+h1,h2,h3,h4{font-family:var(--d);line-height:1.15;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}section{padding:44px 0 0;scroll-margin-top:60px}h2{font-size:clamp(25px,3.4vw,34px);margin-bottom:10px}h3{font-size:19px}.lead{color:var(--soft);max-width:68ch}
+ul{margin:8px 0 0;padding-left:20px}li{margin:5px 0}
+.tag{display:inline-block;font:700 12px/1 var(--b);padding:6px 10px;border-radius:99px;vertical-align:middle;white-space:nowrap}.t-ok{background:var(--okbg);color:var(--ok)}.t-pro{background:var(--peach);color:var(--orgd)}.t-q{border:1.5px dashed var(--orgd);color:var(--orgd)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--plum);color:#fff;padding:40px 0 30px}header .k{color:var(--org);font-weight:700;font-size:14px}
+header h1{font-size:clamp(32px,5.4vw,52px);font-weight:800;margin:8px 0 14px}header p{color:#ded5ef;max-width:66ch}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:24px}.facts div{border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:14px}.facts b{display:block;font:700 18px/1.25 var(--d);color:var(--org)}.facts span{font-size:13px;color:#ded5ef}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:13px;color:#ded5ef;align-items:center}.legend .t-ok{background:#e2f3e8;color:#1f6b43}.legend .t-pro{background:#fff0e6;color:#a84808}.legend .t-q{color:#ffb283;border-color:#ffb283}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}nav .w{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}nav a{white-space:nowrap;text-decoration:none;font-weight:600;font-size:14px;padding:7px 11px;border-radius:99px}nav a:hover{background:var(--lav)}
+@media(max-width:700px){.facts{grid-template-columns:1fr 1fr}}
+</style>
+<header><div class="w">
+<div class="k">Make IT Real · 10. urodziny Plus Jeden · Poznań</div>
+<h1>Brief dla trenera Replit</h1>
+<p>Jak wygląda warsztat i z jakich części się składa. Czwartkową godzinę z Replit prowadzi Martyna, Twoje wejścia są w piątek. Uczestnicy mają przejść od prawdziwego problemu do działającego prototypu z pomocą AI. To nie jest kurs programowania.</p>
+<div class="facts">
+<div><b>Czw 17.12</b><span>9:00–13:00 · koncepcja i godzina z Replit</span></div>
+<div><b>Pt 18.12</b><span>9:00–17:00 · budowanie i prezentacje</span></div>
+<div><b>6 × 5 osób</b><span>ok. 30 uczestników 18+, różny poziom</span></div>
+<div><b>Replit Core</b><span>dla każdego uczestnika (20 USD)</span></div>
+</div>
+<div class="legend"><span><span class="tag t-ok">Ustalone</span> tak działamy</span><span><span class="tag t-pro">Propozycja</span> chętnie zmienimy po Twojej opinii</span><span><span class="tag t-q">Do ustalenia</span> brak decyzji</span></div>
+</div></header>
+<nav aria-label="Sekcje"><div class="w"><a href="#idea">Idea</a><a href="#czwartek">Czwartek</a><a href="#piatek">Piątek</a><a href="#projekty">Projekty</a><a href="#replit">Replit w zespole</a></div></nav>
+
+<main class="w">
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.box{border:1px solid var(--line);border-radius:18px;padding:20px}.box h3{margin-bottom:8px}.fill{background:var(--lav);border-color:transparent}.warm{background:var(--peach);border-color:transparent}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}.flow div{border-top:4px solid var(--org);padding-top:10px}.flow b{display:block;font-family:var(--d)}.flow span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.two{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}}
+</style>
+<section id="idea">
+<h2>Jak chcemy prowadzić <span class="tag t-ok">Ustalone</span></h2>
+<p class="lead">Nie wrzucamy nikogo na głęboką wodę. Nowe funkcje wchodzą po kolei, jak na warsztacie z Excela: najpierw reguły, w kolejnej części formatowanie warunkowe. Warsztat budowania to ok. 5 godzin, więc dzielimy go na 3–4 Twoje wejścia.</p>
+<div class="flow">
+<div><b>1. Pokazujesz</b><span>krótko, na przykładzie</span></div>
+<div><b>2. Zespoły robią</b><span>od razu w swoim projekcie</span></div>
+<div><b>3. Sprawdzamy</b><span>czy każdy zespół ma efekt bloku</span></div>
+<div><b>4. Następna funkcja</b><span>kolejne wejście</span></div>
+</div>
+<div class="two">
+<div class="box fill"><h3>Po czwartku</h3><p>Każdy umie się zalogować, wie, jak wygląda Replit i gdzie czego szukać, jest w zespole i w jego projekcie. Zespół ma odbiorcę, problem i plan prototypu.</p></div>
+<div class="box warm"><h3>W piątek</h3><p>Uczestnicy przychodzą tylko pracować. Nikt już nic nie konfiguruje. Na koniec sześć zespołów pokazuje działające prototypy.</p></div>
+</div>
+</section>
+
+<style>
+.scroll{overflow-x:auto;margin-top:16px}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--soft)}td:first-child{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+tr.me td{background:var(--peach)}tr.me td:first-child{box-shadow:inset 5px 0 0 var(--org)}tr.br td{color:var(--soft);font-weight:400}
+.check{list-style:none;padding:0}.check li{display:flex;gap:10px;align-items:flex-start}.check input{width:18px;height:18px;margin-top:4px;flex:0 0 18px;accent-color:#e8732a}
+</style>
+<section id="czwartek">
+<h2>Czwartek 17.12, 9:00–13:00</h2>
+<p class="lead">Design Thinking, a na koniec godzina z Replit, którą prowadzi Martyna. Między blokami czekają przekąski. Godziny dnia są ustalone, podział na bloki to <span class="tag t-pro">Propozycja</span>.</p>
+<div class="scroll"><table>
+<thead><tr><th>Godzina</th><th>Blok</th><th>Co się dzieje</th></tr></thead>
+<tbody>
+<tr><td>9:00–9:15</td><td>Otwarcie</td><td>Idea, zasady, cztery wyzwania</td></tr>
+<tr><td>9:15–9:35</td><td>Design Thinking</td><td>Metoda i sposób pracy</td></tr>
+<tr><td>9:35–10:20</td><td>Potrzeby odbiorców</td><td>Konsultacje z przedstawicielami, ostateczne zespoły</td></tr>
+<tr class="br"><td>10:20–10:35</td><td>Przerwa</td><td>Przekąski</td></tr>
+<tr><td>10:35–11:45</td><td>Pomysły i plan</td><td>Problem, odbiorca, jeden scenariusz do zbudowania</td></tr>
+<tr class="br"><td>11:45–12:00</td><td>Przerwa</td><td>Przekąski</td></tr>
+<tr class="me"><td>12:00–13:00</td><td><b>Start w Replit</b> (Martyna)</td><td>Logowanie, projekt zespołu, orientacja w narzędziu, tryby Agenta</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h3>Godzina z Replit: prowadzi Martyna</h3>
+<ul>
+<li><b>15 min:</b> logowanie i sprawdzenie, że każdy ma aktywne Core</li>
+<li><b>10 min:</b> właściciel tworzy projekt zespołu i zaprasza resztę, wszyscy dołączają</li>
+<li><b>20 min:</b> gdzie czego szukać: czat z Agentem, podgląd aplikacji, pliki, tablica zadań, historia i checkpointy, baza danych, connectors, Publish</li>
+<li><b>10 min:</b> jaki tryb wybierać i jak nie przepalić limitu</li>
+<li><b>5 min:</b> test wyjściowy</li>
+</ul></div>
+<div class="box"><h3>Test wyjściowy: każda osoba</h3>
+<ul class="check">
+<li><input type="checkbox" id="e1"><label for="e1">jest zalogowana na swoim laptopie</label></li>
+<li><input type="checkbox" id="e2"><label for="e2">otworzyła projekt swojego zespołu</label></li>
+<li><input type="checkbox" id="e3"><label for="e3">umie znaleźć czat, podgląd i historię zmian</label></li>
+<li><input type="checkbox" id="e4"><label for="e4">wie, że domyślnie pracujemy w Free Mode</label></li>
+<li><input type="checkbox" id="e5"><label for="e5">zna swoją rolę w zespole na pierwszy blok w piątek</label></li>
+</ul></div>
+</div>
+<div class="box warm" style="margin-top:14px"><p>Chcemy wcześniej wysłać uczestnikom instrukcję założenia konta. Missions, skille i integracje zostają na piątek.</p></div>
+</section>
+
+<style>
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border-top:2px solid var(--line);padding:22px 0}.when b{display:block;font:800 22px/1.2 var(--d);color:var(--orgd)}.when span{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}h4{font-size:14px;color:var(--soft)}.done{margin-top:12px;font-weight:600}
+.prompt{margin-top:12px;background:var(--lav);border-radius:12px;padding:14px}.prompt code{display:block;font:14px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.prompt button{margin-top:10px;font:700 13px var(--b);border:0;border-radius:99px;padding:8px 14px;background:var(--org);color:#291942;cursor:pointer}
+@media(max-width:700px){.step,.cols{grid-template-columns:1fr}.step{gap:8px}}
+</style>
+<section id="piatek">
+<h2>Piątek 18.12, 9:00–17:00</h2>
+<p class="lead">Cztery wejścia, łącznie ok. 70 minut. Reszta to praca zespołów. W środku dnia dłuższa przerwa na pizzę, a między blokami przekąski. Układ wejść to <span class="tag t-pro">Propozycja</span>.</p>
+<div class="scroll"><table>
+<thead><tr><th>Godzina</th><th>Blok</th><th>Efekt</th></tr></thead>
+<tbody>
+<tr class="me"><td>9:00–9:30</td><td><b>Wejście 1:</b> od koncepcji do pierwszej wersji</td><td>Zespół ma zaakceptowany plan</td></tr>
+<tr><td>9:30–11:00</td><td>Praca zespołów</td><td>Szkielet i główny scenariusz</td></tr>
+<tr class="br"><td>11:00–11:15</td><td>Przerwa</td><td>Przekąski</td></tr>
+<tr class="me"><td>11:15–11:30</td><td><b>Wejście 2:</b> dane i baza danych</td><td>Wiadomo, co trafia do bazy</td></tr>
+<tr><td>11:30–12:30</td><td>Praca zespołów</td><td>Baza, treści, interakcje</td></tr>
+<tr class="br"><td>12:30–13:30</td><td><b>Dłuższa przerwa na pizzę</b></td><td>Ok. godziny na jedzenie i rozmowy</td></tr>
+<tr class="me"><td>13:30–13:45</td><td><b>Wejście 3:</b> wygląd i naprawianie błędów</td><td>Czytelnie na telefonie i laptopie</td></tr>
+<tr><td>13:45–14:15</td><td>Praca zespołów</td><td>Prototyp gotowy do testów</td></tr>
+<tr><td>14:15–14:55</td><td>Testy i feedback</td><td>Uwagi od odbiorców i mentorów</td></tr>
+<tr class="br"><td>14:55–15:05</td><td>Przerwa</td><td>Przekąski</td></tr>
+<tr class="me"><td>15:05–15:15</td><td><b>Wejście 4:</b> przygotowanie demo</td><td>Lista ostatnich poprawek</td></tr>
+<tr><td>15:15–16:00</td><td>Poprawki i próba</td><td>Zrzuty ekranu lub nagranie na wszelki wypadek</td></tr>
+<tr><td>16:00–17:00</td><td>Prezentacje</td><td>6 zespołów, wyróżnienie społeczności</td></tr>
+</tbody></table></div>
+
+<div class="step" style="margin-top:24px"><div class="when"><b>Wejście 1</b><span>9:00 · 30 min</span></div><div>
+<h3>Od koncepcji do pierwszej wersji</h3>
+<div class="cols"><div><h4>Pokazujesz</h4><ul><li>jak opisać odbiorcę, problem i jeden scenariusz</li><li>Plan mode: najpierw plan, potem kod</li><li>checkpointy i cofanie zmian</li></ul></div><div><h4>Zespoły robią</h4><ul><li>zamieniają kartę koncepcji z czwartku w prompt</li><li>poprawiają plan i go akceptują</li></ul></div></div>
+<p class="done">Na koniec bloku: plan zaakceptowany i Agent buduje pierwszą wersję.</p>
+<div class="prompt"><code>I want to build a prototype for [target group] who struggle with [problem].
+The one thing a user must be able to do: [main scenario].
+The whole interface must be in Polish and work on a phone and a laptop.
+No user accounts and no personal data.
+Ask me up to 3 questions, then propose a plan. Do not write code yet.</code><button type="button">Kopiuj prompt</button></div>
+</div></div>
+
+<div class="step"><div class="when"><b>Wejście 2</b><span>11:15 · 15 min</span></div><div>
+<h3>Dane i baza danych</h3>
+<div class="cols"><div><h4>Pokazujesz</h4><ul><li>czym jest tabela i rekord, bez teorii</li><li>jak poprosić o bazę i gdzie ją podejrzeć</li><li>dane przykładowe zamiast prawdziwych</li></ul></div><div><h4>Zespoły robią</h4><ul><li>wybierają, co zapisują</li><li>dodają dane i jedną interakcję na nich</li></ul></div></div>
+<p class="done">Na koniec bloku: coś da się dodać, zaznaczyć lub przefiltrować i to naprawdę działa.</p>
+<div class="prompt"><code>Add a database for [items]. Each record has: [fields], plus "source" and "last updated".
+Fill it with 10 demo records clearly labelled as examples.
+Do not invent real institutions or events.
+Show the records on [screen] and let the user filter them by [field].</code><button type="button">Kopiuj prompt</button></div>
+</div></div>
+
+<div class="step"><div class="when"><b>Wejście 3</b><span>13:30 · 15 min</span></div><div>
+<h3>Wygląd i naprawianie błędów</h3>
+<div class="cols"><div><h4>Pokazujesz</h4><ul><li>jak prosić o zmiany wyglądu pod konkretnego odbiorcę</li><li>jak zgłosić błąd: co kliknąłem, czego chciałem, co widzę</li></ul></div><div><h4>Zespoły robią</h4><ul><li>sprawdzają aplikację na telefonie</li><li>naprawiają najważniejszy błąd</li></ul></div></div>
+<p class="done">Na koniec bloku: główny scenariusz da się przejść na telefonie bez błędów.</p>
+<div class="prompt"><code>When I click [button], I expected [X] but I see [Y].
+Explain the cause in simple Polish, then fix only this problem.</code><button type="button">Kopiuj prompt</button></div>
+<div class="box warm" style="margin-top:12px"><h4>Opcjonalnie, 5 minut: pokaz możliwości <span class="tag t-q">Do ustalenia</span></h4><p>Agent Skills, integracje (connectors) i Missions jako ciekawostka dla chętnych. Missions to praca wielu agentów na cel z budżetem ustawianym w dolarach, więc proponujemy, żeby zespoły ich nie uruchamiały. Nie sprawdziliśmy, czy są dostępne w Core.</p></div>
+</div></div>
+
+<div class="step"><div class="when"><b>Wejście 4</b><span>15:05 · 10 min</span></div><div>
+<h3>Przygotowanie demo</h3>
+<div class="cols"><div><h4>Pokazujesz</h4><ul><li>checkpoint przed ostatnimi zmianami</li><li>jak pokazać aplikację: podgląd lub publikacja</li><li>żadnych nowych dużych funkcji po 15:30</li></ul></div><div><h4>Każdy zespół prezentuje (ok. 7 minut)</h4><ul><li>problem i odbiorcę</li><li>rozwiązanie i główne funkcje</li><li>działanie na żywo</li><li>co można rozwinąć dalej</li></ul></div></div>
+<div class="prompt"><code>Go through the main scenario as a first-time user.
+List what is broken or confusing, most serious first. Do not change anything yet.</code><button type="button">Kopiuj prompt</button></div>
+</div></div>
+</section>
+
+<style>
+.skel{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:16px}.skel div{background:var(--lav);border-radius:14px;padding:14px;font-size:14px}.skel b{display:block;font-family:var(--d);margin-bottom:4px}
+.case dl{margin:10px 0 0}.case dt{font-weight:700;font-size:13px;color:var(--orgd);margin-top:10px}.case dd{margin:2px 0 0;font-size:15px}
+@media(max-width:800px){.skel{grid-template-columns:1fr 1fr}}
+</style>
+<section id="projekty">
+<h2>Wspólna struktura projektów <span class="tag t-q">Do przemyślenia razem</span></h2>
+<p class="lead">Chcemy, żeby sześć prototypów było w miarę podobnie zbudowanych. Łatwiej wtedy prowadzić wszystkich tym samym rytmem.</p>
+<div class="skel">
+<div><b>Start</b>dla kogo to jest i jaki problem rozwiązuje</div>
+<div><b>Scenariusz</b>jeden proces działający od początku do końca</div>
+<div><b>Baza danych</b>dane przykładowe, bez danych osobowych</div>
+<div><b>Wygląd</b>czytelny na telefonie i komputerze</div>
+<div><b>O projekcie</b>źródła, ograniczenia, co dalej</div>
+</div>
+<p style="margin-top:12px"><b>Poza zakresem:</b> konta użytkowników, płatności, wysyłka e-maili i automatyczne pobieranie danych z innych stron.</p>
+
+<h2 style="margin-top:34px">Cztery wyzwania</h2>
+<p class="lead">Każde wyzwanie bierze 1 lub 2 zespoły. Szczegółowy zakres zespół ustala po rozmowie z odbiorcami. „Minimum na demo” i zawartość bazy to nasza propozycja doprecyzowania.</p>
+<div class="two case">
+<div class="box"><h3>1. Bezpieczni w sieci w czasach AI</h3><p class="lead">Przedsiębiorcy, freelancerzy, pracownicy małych firm</p><dl><dt>Minimum na demo</dt><dd>Symulacja podejrzanej sytuacji: wybór reakcji, informacja zwrotna, checklista.</dd><dt>W bazie</dt><dd>Scenariusze, odpowiedzi, anonimowe wyniki.</dd><dt>Uwaga</dt><dd>Tylko zmyślone przykłady, bez instrukcji oszustw. Nie każdy deepfake da się rozpoznać.</dd></dl></div>
+<div class="box"><h3>2. Usprawnienia Plus Jeden</h3><p class="lead">Zespół Plus Jeden, coworkerzy, uczestnicy wydarzeń</p><dl><dt>Minimum na demo (jedna z opcji)</dt><dd>A: wolne terminy salki, zgłoszenie rezerwacji, lista dla zespołu. B: wydarzenie, odbiorcy, kanały i plan promocji.</dd><dt>W bazie</dt><dd>Terminy i zgłoszenia albo wydarzenia i kanały.</dd><dt>Uwaga</dt><dd>Przykładowe dane, bez prawdziwych rezerwacji.</dd></dl></div>
+<div class="box"><h3>3. Wydarzenia w Poznaniu w jednym miejscu</h3><p class="lead">Przedsiębiorcy, specjaliści, studenci</p><dl><dt>Minimum na demo</dt><dd>Lista wydarzeń z filtrami (temat, data, rodzaj) i widokiem szczegółów.</dd><dt>W bazie</dt><dd>Wydarzenia i społeczności ze źródłem i datą aktualizacji.</dd><dt>Uwaga</dt><dd>Wpisujemy tylko to, co da się sprawdzić.</dd></dl></div>
+<div class="box"><h3>4. Pomysł na biznes sprawdzony z klientem</h3><p class="lead">Początkujący przedsiębiorcy i founderzy</p><dl><dt>Minimum na demo</dt><dd>Kreator problemu i klienta, plan pięciu rozmów, checklista wniosków.</dd><dt>W bazie</dt><dd>Założenia, pytania, przykładowe notatki.</dd><dt>Uwaga</dt><dd>AI nie zastępuje rozmów z ludźmi. Notatki bez danych rozmówców.</dd></dl></div>
+</div>
+</section>
+
+<section id="replit">
+<h2>Replit w zespole: o czym pamiętać</h2>
+<div class="two">
+<div class="box"><h3>Tryby i modele</h3><ul>
+<li><b>Free Mode jako domyślny.</b> Model dobiera się sam. W Core limit odnawia się co 5 godzin i ma też pułap tygodniowy.</li>
+<li><b>Power Mode wyjątkowo</b>, np. gdy ten sam błąd wraca po dwóch próbach. Pozwala wybrać model i zużywa kredyty.</li>
+<li><b>Max Mode</b> proponujemy pominąć.</li>
+</ul></div>
+<div class="box"><h3>Wspólny projekt</h3><ul>
+<li>Zapraszamy przez <b>Invite</b>: e-mailem lub prywatnym linkiem. Kto ma link, może edytować.</li>
+<li>Właściciel w Core może zaprosić do 5 osób: 4 z zespołu i np. mentora.</li>
+<li><b>Praca całego zespołu zużywa kredyty właściciela.</b></li>
+<li>W Core działa <b>jedno zadanie w tle naraz</b>, więc zespół ustala kolejkę.</li>
+</ul></div>
+<div class="box fill"><h3>Role w zespole <span class="tag t-pro">Propozycja</span></h3><p>Operator AI, treści i źródła, wygląd, tester jako użytkownik, prezentacja i pilnowanie czasu. Operator zmienia się po każdym wejściu, żeby jedna osoba nie robiła wszystkiego.</p></div>
+<div class="box fill"><h3>Plany awaryjne</h3><ul><li>Coś się popsuło: cofnięcie do checkpointu.</li><li>Właścicielowi skończył się limit: inna osoba robi <b>Remix</b> na swoim koncie. Czat zaczyna się od nowa, a baza jest osobna, więc warto to wcześniej przećwiczyć.</li></ul></div>
+</div>
+<div class="box" style="margin-top:14px"><h3>Mentorzy na miejscu <span class="tag t-q">Do ustalenia</span></h3><p>Rozważamy zaproszenie kilku osób z programu mentoringowego. Pomagałyby zespołom przy zadaniu: projektowo, pomysłowo i merytorycznie, a Ty skupiasz się na Replit. Na start proponujemy 2–3 osoby, każdą do 2–3 zespołów.</p></div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font-size:13px;color:var(--soft)}
+</style>
+<footer>Informacje o Replit sprawdzone 8.12.2026. Narzędzie często się zmienia, więc warto je potwierdzić tuż przed warsztatem. Źródła:
+<a href="https://docs.replit.com/build/invite-teammates">praca w zespole</a>,
+<a href="https://docs.replit.com/features/agent/agent-modes">tryby Agenta</a>,
+<a href="https://docs.replit.com/help/pricing-and-plans">limity planów</a>,
+<a href="https://docs.replit.com/core-concepts/agent/checkpoints-and-rollbacks">checkpointy</a>,
+<a href="https://docs.replit.com/getting-started/quickstarts/remix-an-app">Remix</a>.
+</footer>
+</main>
+
+<script>
+document.querySelectorAll('.prompt button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var code=b.parentNode.querySelector('code');
+    function fallback(){var r=document.createRange();r.selectNodeContents(code);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Zaznaczone, skopiuj ręcznie';}
+    try{navigator.clipboard.writeText(code.textContent).then(function(){b.textContent='Skopiowano';setTimeout(function(){b.textContent='Kopiuj prompt'},2000)},fallback)}catch(e){fallback()}
+  });
+});
+document.querySelectorAll('.check input').forEach(function(i){
+  var k='mir-trener-'+i.id;
+  try{i.checked=localStorage.getItem(k)==='1'}catch(e){}
+  i.addEventListener('change',function(){try{localStorage.setItem(k,i.checked?'1':'0')}catch(e){}});
+});
+</script>
+</body>
+</html>
